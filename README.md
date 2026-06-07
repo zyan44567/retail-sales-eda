@@ -53,18 +53,3 @@ Most businesses know their total revenue. Few know *which orders are silently ki
 - Scikit-learn (RandomForestClassifier)
 
 ---
-
-## 🚀 Run It
-
-```bash
-git clone https://github.com/YOUR_USERNAME/retail-sales-eda
-cd retail-sales-eda
-pip install pandas numpy matplotlib seaborn scikit-learn
-jupyter notebook eda_superstore_analysis.ipynb
-```
-
-No external dataset needed — data is generated inside the notebook.
-
----
-
-## 📁 Files
